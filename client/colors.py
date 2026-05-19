@@ -1,0 +1,18 @@
+BG_MAIN          = "#FAF6F0"
+BG_PANEL         = "#F2EBE0"
+BG_LOG           = "#FDFAF6"
+BG_INPUT         = "#FFFFFF"
+
+ACCENT_MINT      = "#A8D5B5"
+ACCENT_MINT_DARK = "#7BBF96"
+ACCENT_LILAC     = "#C3B1D6"
+ACCENT_LILAC_DARK = "#A690BF"
+
+TEXT_PRIMARY     = "#3D3530"
+TEXT_SECONDARY   = "#7A6F68"
+TEXT_WIN         = "#4A7C59"
+TEXT_ERROR       = "#9B5C5C"
+TEXT_OWN         = "#5C4E8A"
+
+BORDER           = "#DDD0C4"
+BG_WIN_ROW       = "#E8F5EE"
